@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Maxwell 
 
-<!--
-**DisguisedMax/DisguisedMax** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science student with experience in:
 
-Here are some ideas to get you started:
+C • C++ • Java • JavaScript
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy building backend systems, CLI tools, and interactive programs.
+
+## Projects
+
+### Task Manager CLI
+Command line task manager written in C.
+
+### Text Adventure Game
+Zork-style text adventure built with a team.
+
+### Hotel Reservation System
+C program for managing hotel bookings and reservations.
+
+## Currently Working On 
+Improving backend development and system programming skills.
+A Distributed Image Transfer System using Javascript(Node.js)
