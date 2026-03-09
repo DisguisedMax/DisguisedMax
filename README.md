@@ -2,7 +2,7 @@
 
 Computer Science student with experience in:
 
-C • C++ • Java • JavaScript
+C • C++ • Java • JavaScript • C#
 
 I enjoy building backend systems, CLI tools, and interactive programs.
 
