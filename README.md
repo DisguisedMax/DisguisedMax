@@ -18,5 +18,10 @@ Zork-style text adventure built with a team.
 C program for managing hotel bookings and reservations.
 
 ## Currently Working On 
+
+### A Distributed Image Transfer System 
+Written in Javascript(Node.js).
+The client authenticates with the server and can request a large JPEG image (≥1MB).
+All communication is performed using a predefined data packet structure over TCP/IP.
+
 Improving backend development and system programming skills.
-A Distributed Image Transfer System using Javascript(Node.js)
